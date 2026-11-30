@@ -1,0 +1,17 @@
+<h2>Players</h2>
+
+@if (players().length === 0) {
+  <p>Loading players...</p>
+} @else {
+  <ul class="players">
+    @for (player of players(); track player.name) {
+      <li class="player">
+        <img class="player__img" [src]="player.imgURL" [alt]="player.name" />
+        <div class="player__body">
+          <h3 class="player__name">{{ player.name }}</h3>
+          <p class="player__info">{{ player.info }}</p>
+        </div>
+      </li>
+    }
+  </ul>
+}

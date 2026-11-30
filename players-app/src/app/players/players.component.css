@@ -1,0 +1,47 @@
+:host {
+  display: block;
+  padding: 2rem;
+}
+
+.players {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.player {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #e2e2e2;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.player__img {
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #f0f0f0;
+}
+
+.player__body {
+  min-width: 0;
+}
+
+.player__name {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.player__info {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;
+  color: #666;
+}
